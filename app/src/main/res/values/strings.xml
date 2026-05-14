@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">News Headlines</string>
+    <string name="read_full_article">Read Full Article</string>
+    <string name="refresh">Refresh</string>
+    <string name="news_image">News Image</string>
+    <string name="failed_to_load_news">Failed to load news</string>
+    <string name="loading_error">Error: %1$s</string>
+    <string name="app_logo">App Logo</string>
+</resources>
